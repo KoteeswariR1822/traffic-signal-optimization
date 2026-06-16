@@ -1,0 +1,11 @@
+<routes>
+    <vType id="car" accel="1.0" decel="4.5" length="5" maxSpeed="25"/>
+
+    <flow id="high_flow_ns" type="car" begin="0" end="3600"
+          number="1200"
+          from="north_in" to="south_out"/>
+
+    <flow id="high_flow_sn" type="car" begin="0" end="3600"
+          number="1200"
+          from="south_in" to="north_out"/>
+</routes>

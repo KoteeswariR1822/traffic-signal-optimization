@@ -1,0 +1,11 @@
+<configuration>
+    <input>
+        <net-file value="intersection.net.xml"/>
+        <route-files value="low.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="800"/>
+    </time>
+</configuration>
